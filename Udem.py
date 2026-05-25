@@ -1,5 +1,3 @@
-from typing import Any, List, Dict, Tuple
-from collections import deque
 
 class GrafoLista:
 
